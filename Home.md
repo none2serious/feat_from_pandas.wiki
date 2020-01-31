@@ -1,3 +1,3 @@
-[logo]:derp_sm.png
+[logo]:https://github.com/none2serious/feat_from_pandas/derp_sm.png
 ![Derp][logo]<br>
 Welcome to the feat_from_pandas wiki!
